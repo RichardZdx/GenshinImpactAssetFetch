@@ -1,0 +1,18 @@
+# 临时数据文件
+*.json
+!.github/**
+
+# 构建产物
+GenshinDiff
+GenshinDiff.exe
+dist/
+build/
+*.spec
+venv/
+
+# IDE
+.idea/
+.DS_Store
+
+# 保留脚本
+!reliquary_diff.py
